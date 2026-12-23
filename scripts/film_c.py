@@ -17,6 +17,8 @@ def box(txt,seed,soft):
     a=np.asarray(im).astype(np.float32);a[...,:3]*=a[...,3:]/255;return a
 DARK={'found','smile','undraw','you','choice','player'}
 BX=[(AT[s]+a,AT[s]+b,bubble(t,i,kd=='him') if kd else box(t,i,s in DARK),x,y,i) for i,(s,a,b,t,x,y,kd) in enumerate(CAP)]
+# one box that sits beside another: his shadow has just left without him, and the line before it stays up
+BX.append((AT['chase']+74,AT['chase']+LEN['chase'],box('EVEN MY SHADOW.',41,False),.20,.86,41))
 def letter(im,f):
     for a,b,A,x,y,i in BX:
         if a<=f<b:
