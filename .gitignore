@@ -1,0 +1,9 @@
+clips/
+scripts/cache/
+scripts/out/
+scripts/*.wav
+scripts/stems.npz
+libs/
+__pycache__/
+*.mp4
+*.exr
