@@ -29,9 +29,9 @@ Two things worth knowing. When you see `smile = 1.00` on screen, that number rea
 
 ![The soundtrack](media/making_sound.jpg)
 
-## Who did what
+## The workflow
 
-![Who did what](media/making_who.jpg)
+![The workflow](media/making_workflow.jpg)
 
 ![The film](media/film_sheet.jpg)
 
