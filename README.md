@@ -61,6 +61,6 @@ It was made on an RTX 3070 Ti and a Ryzen 5800X3D, one shot at a time. The sound
 
 ## Licence
 
-The code is MIT. The film, the character, the story, the title and the artwork are © 2026 Surjiv Krishna. Please ask before reusing those.
+The code is MIT. The film, the character, the story, the title and the artwork are © 2026 SlizerTheChosen. Please ask before reusing those.
 
 Fonts keep their own licences, which are in `licenses/`: Anton and Comic Neue (SIL Open Font License) and DejaVu Sans Mono.
