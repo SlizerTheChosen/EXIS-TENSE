@@ -10,7 +10,7 @@ He's right. This repository is him.
 
 **No image model. No video model. No stock footage, 3D assets, textures or recorded music.** Python describes every character, set, light, camera and sound. Blender's Cycles turns the geometry into raw layers, and a comic shader written in numpy and OpenCV draws the frames you see.
 
-Code written by Claude Opus 5.6.
+Made by SlizerTheChosen with Claude Opus 5.6, which wrote all the code.
 
 ## How one frame is made
 
