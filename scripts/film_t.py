@@ -31,7 +31,7 @@ NEED=lambda t:max(1.7,.95+.33*WORDS(t));GAP=14                       # time to f
 LINES=[('promise',10,'WAIT FOR ME.',.80,.20,'her'),('promise',44,"I'LL BE ON\nTHE LAST TRAIN.",.80,.22,'her'),
 ('waitA',14,'I COME HERE EVERY NIGHT.',.76,.17),('waitB',22,'HOW LONG HAVE\nI BEEN HERE?',.82,.86),('memory',26,"I CAN'T REMEMBER HER FACE.",.77,.88),
 ('dots',14,"THE DOTS DON'T MOVE\nWITH MY HAND.",.80,.84),('dots',78,'AM I AI?',.14,.88),
-('count',10,'AI GETS HANDS WRONG.\nI HAVE FIVE.',.24,.86),('count',74,'AI FACES MELT.\nMINE COMES BACK.',.79,.86),('count',124,'SO WHAT AM I?',.79,.88),
+('count',10,'AI GETS FINGERS WRONG.\nI HAVE FIVE.',.24,.86),('count',74,'AI FACES MELT.\nMINE COMES BACK.',.79,.86),('count',124,'SO WHAT AM I?',.79,.88),
 ('arrive',10,'HER TRAIN.',.22,.84),('train',72,"SHE'S NOT ON IT. ONLY ME.",.50,.09),('doors',13,'THERE IS NOTHING INSIDE.\nNOBODY DREW IT.',.76,.82),
 ('loop',30,"THERE'S ONLY ONE PLATFORM.",.24,.12),('chase',7,'THE MORE I KNOW,\nTHE LESS OF ME IS LEFT.',.79,.86),('undraw',12,"DON'T STOP DRAWING ME.",.20,.88),
 ('found',8,"I'M NOT A MAN.\nNOT EVEN A VIDEO.",.80,.28),('found',74,"I'M CODE.",.24,.80),('found',146,'NOBODY WROTE HER.',.22,.80),('gone',52,'SOMEBODY WROTE ME\nWAITING FOR NO ONE.',.22,.20),
